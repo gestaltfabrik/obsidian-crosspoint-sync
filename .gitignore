@@ -1,0 +1,28 @@
+# Dependencies
+node_modules
+
+# Build output (built by CI and attached to the GitHub release)
+main.js
+*.js.map
+*.map
+
+# Obsidian local plugin data (credentials, cache)
+data.json
+
+# Editors / OS
+.DS_Store
+.vscode/
+.idea/
+*.iml
+
+# Local tooling and notes, not part of the plugin
+.claude/
+logs/
+skills/
+*.log
+.env
+.env.*
+
+# Local-only docs
+VERSIONING.md
+obsidian-crosspoint-SPEC.md

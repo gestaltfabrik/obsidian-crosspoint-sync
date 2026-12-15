@@ -1,0 +1,9 @@
+{
+	"id": "crosspoint-clippings",
+	"name": "CrossPoint Clippings",
+	"version": "1.0.0",
+	"minAppVersion": "1.5.7",
+	"description": "Import highlights from your crosspoint-sync server into one note per book.",
+	"author": "Andrei Bocan",
+	"isDesktopOnly": false
+}
