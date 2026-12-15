@@ -4,6 +4,8 @@ Obsidian plugin that imports the highlights stored on a **crosspoint-sync** serv
 **one note per book**, grouped by chapter, incrementally synced (edits and deletions included).
 No Readwise, no third-party service.
 
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/gstltfbrk)
+
 ## Setup
 
 1. Install the plugin (copy `main.js`, `manifest.json`, `styles.css` into `<vault>/.obsidian/plugins/crosspoint-clippings/`).
@@ -44,3 +46,9 @@ npm test        # vitest (fake server + fake vault, no network)
 npm run build   # type-check + bundle main.js
 npm run lint
 ```
+
+## Support the project
+
+If this plugin is useful to you, you can support me by buying me a coffee 🙌
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/gstltfbrk)
